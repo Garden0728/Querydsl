@@ -1,0 +1,88 @@
+Initialized native services in: /Users/garden/.gradle/native
+Initialized jansi services in: /Users/garden/.gradle/native
+The client will now receive all logging from the daemon (pid: 68668). The daemon log file: /Users/garden/.gradle/daemon/9.5.1/daemon-68668.out.log
+Starting 24th build in daemon [uptime: 1 hrs 51 mins 2.659 secs, performance: 99%, GC rate: 0.00/s, heap usage: 8% of 512 MiB, non-heap usage: 25% of 384 MiB]
+Using 18 worker leases.
+Operational build model parameters: {cachingModelBuilding=false, configurationCache=false, configurationCacheDisabledReason=null, configurationCacheParallelLoad=false, configurationCacheParallelStore=false, configureOnDemand=false, invalidateCoupledProjects=false, isolatedProjects=false, modelAsProjectDependency=false, modelBuilding=false, parallelModelBuilding=false, parallelProjectConfiguration=false, parallelProjectExecution=false, resilientModelBuilding=false}
+Now considering [/Users/garden/springproject/querydsl] as hierarchies to watch
+Watching the file system is configured to be enabled if available
+File system watching is active
+Starting Build
+Settings evaluated using settings file '/Users/garden/springproject/querydsl/settings.gradle'.
+Projects loaded. Root project using build file '/Users/garden/springproject/querydsl/build.gradle'.
+Included projects: [root project 'querydsl']
+
+> Configure project :
+Evaluating root project 'querydsl' using build file '/Users/garden/springproject/querydsl/build.gradle'.
+Resolved plugin [id: 'java']
+Resolved plugin [id: 'org.springframework.boot', version: '4.1.0']
+Resolved plugin [id: 'io.spring.dependency-management', version: '1.1.7']
+Applying dependency management to configuration 'annotationProcessor' in project 'querydsl'
+Applying dependency management to configuration 'apiElements' in project 'querydsl'
+Applying dependency management to configuration 'archives' in project 'querydsl'
+Applying dependency management to configuration 'bootArchives' in project 'querydsl'
+Applying dependency management to configuration 'compileClasspath' in project 'querydsl'
+Applying dependency management to configuration 'compileOnly' in project 'querydsl'
+Applying dependency management to configuration 'default' in project 'querydsl'
+Applying dependency management to configuration 'developmentOnly' in project 'querydsl'
+Applying dependency management to configuration 'implementation' in project 'querydsl'
+Applying dependency management to configuration 'mainSourceElements' in project 'querydsl'
+Applying dependency management to configuration 'productionRuntimeClasspath' in project 'querydsl'
+Applying dependency management to configuration 'runtimeClasspath' in project 'querydsl'
+Applying dependency management to configuration 'runtimeElements' in project 'querydsl'
+Applying dependency management to configuration 'runtimeOnly' in project 'querydsl'
+Applying dependency management to configuration 'testAndDevelopmentOnly' in project 'querydsl'
+Applying dependency management to configuration 'testAnnotationProcessor' in project 'querydsl'
+Applying dependency management to configuration 'testCompileClasspath' in project 'querydsl'
+Applying dependency management to configuration 'testCompileOnly' in project 'querydsl'
+Applying dependency management to configuration 'testImplementation' in project 'querydsl'
+Applying dependency management to configuration 'testResultsElementsForTest' in project 'querydsl'
+Applying dependency management to configuration 'testRuntimeClasspath' in project 'querydsl'
+Applying dependency management to configuration 'testRuntimeOnly' in project 'querydsl'
+All projects evaluated.
+Task name matched 'clean'
+Task name matched 'compileJava'
+Selected primary task 'clean' from project :
+Selected primary task 'compileJava' from project :
+Starting process 'command '/usr/libexec/java_home''. Working directory: /Users/garden/.gradle/daemon/9.5.1 Command: /usr/libexec/java_home -V
+Successfully started process 'command '/usr/libexec/java_home''
+Resolving global dependency management for project 'querydsl'
+Excluding []
+Excluding []
+Tasks to be executed: [task ':clean', task ':compileJava']
+Tasks that were excluded: []
+Resolve mutations for :clean (Thread[#1550,Execution worker,5,main]) started.
+:clean (Thread[#1550,Execution worker,5,main]) started.
+destroyer locations for task group 0 (Thread[#1551,Execution worker Thread 2,5,main]) started.
+
+> Task :clean UP-TO-DATE
+Caching disabled for task ':clean' because:
+  Build cache is disabled
+Task ':clean' is not up-to-date because:
+  Task has not declared any outputs despite executing actions.
+Resolve mutations for :compileJava (Thread[#1550,Execution worker,5,main]) started.
+:compileJava (Thread[#1550,Execution worker,5,main]) started.
+This JVM does not support getting OS memory, so no OS memory status updates will be broadcast
+
+> Task :compileJava
+Custom actions are attached to task ':compileJava'.
+Caching disabled for task ':compileJava' because:
+  Build cache is disabled
+Task ':compileJava' is not up-to-date because:
+  Executed with '--rerun-tasks'.
+The input changes require a full rebuild for incremental task ':compileJava'.
+Compilation mode: default, forking compiler
+Full recompilation is required because no incremental change information is available. This is usually caused by clean builds or changing compiler arguments.
+Compiling with toolchain '/Users/garden/Library/Java/JavaVirtualMachines/ms-21.0.10/Contents/Home'.
+Log level has changed, stopping idle worker daemon with out-of-date log level.
+Starting process 'Gradle Worker Daemon 4'. Working directory: /Users/garden/.gradle/workers Command: /Users/garden/Library/Java/JavaVirtualMachines/ms-21.0.10/Contents/Home/bin/java --add-exports=jdk.compiler/com.sun.tools.javac.api=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.util=ALL-UNNAMED @/Users/garden/.gradle/.tmp/gradle-worker-classpath15366182357408979186txt -Xmx512m -Dfile.encoding=UTF-8 -Duser.country=KR -Duser.language=ko -Duser.variant worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Worker Daemon 4'
+Successfully started process 'Gradle Worker Daemon 4'
+Started Gradle worker daemon (0.122 secs) with fork options DaemonForkOptions{executable=/Users/garden/Library/Java/JavaVirtualMachines/ms-21.0.10/Contents/Home/bin/java, minHeapSize=null, maxHeapSize=null, jvmArgs=[--add-exports=jdk.compiler/com.sun.tools.javac.api=ALL-UNNAMED, --add-exports=jdk.compiler/com.sun.tools.javac.util=ALL-UNNAMED], keepAliveMode=DAEMON}.
+Compiling with JDK Java compiler API.
+Class dependency analysis for incremental compilation took 0.0 secs.
+Created classpath snapshot for incremental compilation in 0.004 secs.
+
+BUILD SUCCESSFUL in 822ms
+2 actionable tasks: 1 executed, 1 up-to-date
+Watched directory hierarchies: [/Users/garden/springproject/querydsl]
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.5.1/userguide/configuration_cache_enabling.html
